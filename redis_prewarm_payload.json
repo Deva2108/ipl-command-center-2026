@@ -1,0 +1,1290 @@
+[
+    {
+        "key": "player:axar_patel",
+        "fields": {
+            "name": "Axar Patel",
+            "team": "Delhi Capitals",
+            "price_cr": 16.5,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 134.1,
+            "death_econ": 7.38,
+            "clutch_score": 8.25,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:kl_rahul",
+        "fields": {
+            "name": "KL Rahul",
+            "team": "Delhi Capitals",
+            "price_cr": 14.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 137.01,
+            "death_econ": 0.0,
+            "clutch_score": 7.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:kuldeep_yadav",
+        "fields": {
+            "name": "Kuldeep Yadav",
+            "team": "Delhi Capitals",
+            "price_cr": 13.25,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 9.33,
+            "clutch_score": 6.62,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:mitchell_starc",
+        "fields": {
+            "name": "Mitchell Starc",
+            "team": "Delhi Capitals",
+            "price_cr": 11.75,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 93.28,
+            "death_econ": 8.67,
+            "clutch_score": 5.88,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:t._natarajan",
+        "fields": {
+            "name": "T. Natarajan",
+            "team": "Delhi Capitals",
+            "price_cr": 10.75,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 57.14,
+            "death_econ": 8.94,
+            "clutch_score": 5.38,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:tristan_stubbs",
+        "fields": {
+            "name": "Tristan Stubbs",
+            "team": "Delhi Capitals",
+            "price_cr": 10.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 160.47,
+            "death_econ": 11.5,
+            "clutch_score": 5.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:mukesh_kumar",
+        "fields": {
+            "name": "Mukesh Kumar",
+            "team": "Delhi Capitals",
+            "price_cr": 8.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 55.56,
+            "death_econ": 10.31,
+            "clutch_score": 4.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:nitish_rana",
+        "fields": {
+            "name": "Nitish Rana",
+            "team": "Delhi Capitals",
+            "price_cr": 4.2,
+            "hand": "Unknown",
+            "role": "Retained (Trade - from RR)",
+            "career_sr": 136.48,
+            "death_econ": 8.44,
+            "clutch_score": 2.1,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:abhishek_porel",
+        "fields": {
+            "name": "Abhishek Porel",
+            "team": "Delhi Capitals",
+            "price_cr": 4.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 150.23,
+            "death_econ": 0.0,
+            "clutch_score": 2.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:ashutosh_sharma",
+        "fields": {
+            "name": "Ashutosh Sharma",
+            "team": "Delhi Capitals",
+            "price_cr": 3.8,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 167.48,
+            "death_econ": 0.0,
+            "clutch_score": 1.9,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:sameer_rizvi",
+        "fields": {
+            "name": "Sameer Rizvi",
+            "team": "Delhi Capitals",
+            "price_cr": 0.95,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 146.96,
+            "death_econ": 0.0,
+            "clutch_score": 0.47,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:dushmantha_chameera",
+        "fields": {
+            "name": "Dushmantha Chameera",
+            "team": "Delhi Capitals",
+            "price_cr": 0.75,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.38,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:karun_nair",
+        "fields": {
+            "name": "Karun Nair",
+            "team": "Delhi Capitals",
+            "price_cr": 0.5,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 132.03,
+            "death_econ": 0.0,
+            "clutch_score": 0.25,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:madhav_tiwari",
+        "fields": {
+            "name": "Madhav Tiwari",
+            "team": "Delhi Capitals",
+            "price_cr": 0.4,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 75.0,
+            "death_econ": 14.0,
+            "clutch_score": 0.2,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:ajay_mandal",
+        "fields": {
+            "name": "Ajay Mandal",
+            "team": "Delhi Capitals",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:tripurana_vijay",
+        "fields": {
+            "name": "Tripurana Vijay",
+            "team": "Delhi Capitals",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:vipraj_nigam",
+        "fields": {
+            "name": "Vipraj Nigam",
+            "team": "Delhi Capitals",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 181.18,
+            "death_econ": 9.34,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:faf_du_plessis",
+        "fields": {
+            "name": "Faf du Plessis",
+            "team": "Delhi Capitals",
+            "price_cr": 1.5,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 136.14,
+            "death_econ": 16.0,
+            "clutch_score": 0.75,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:jake_fraser-mcgurk",
+        "fields": {
+            "name": "Jake Fraser-McGurk",
+            "team": "Delhi Capitals",
+            "price_cr": 0.75,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 201.57,
+            "death_econ": 0.0,
+            "clutch_score": 0.38,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:kyle_jamieson",
+        "fields": {
+            "name": "Kyle Jamieson",
+            "team": "Delhi Capitals",
+            "price_cr": 0.75,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 108.33,
+            "death_econ": 9.67,
+            "clutch_score": 0.38,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:jhye_richardson",
+        "fields": {
+            "name": "Jhye Richardson",
+            "team": "Delhi Capitals",
+            "price_cr": 2.0,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 65.38,
+            "death_econ": 10.47,
+            "clutch_score": 1.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:praveen_dubey",
+        "fields": {
+            "name": "Praveen Dubey",
+            "team": "Delhi Capitals",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:aman_hakim_khan",
+        "fields": {
+            "name": "Aman Hakim Khan",
+            "team": "Delhi Capitals",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 110.58,
+            "death_econ": 13.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:shreyas_iyer",
+        "fields": {
+            "name": "Shreyas Iyer",
+            "team": "Punjab Kings",
+            "price_cr": 26.75,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 135.89,
+            "death_econ": 7.0,
+            "clutch_score": 13.38,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:arshdeep_singh",
+        "fields": {
+            "name": "Arshdeep Singh",
+            "team": "Punjab Kings",
+            "price_cr": 18.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 67.39,
+            "death_econ": 9.03,
+            "clutch_score": 9.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:yuzvendra_chahal",
+        "fields": {
+            "name": "Yuzvendra Chahal",
+            "team": "Punjab Kings",
+            "price_cr": 18.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 43.02,
+            "death_econ": 8.0,
+            "clutch_score": 9.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:marcus_stoinis",
+        "fields": {
+            "name": "Marcus Stoinis",
+            "team": "Punjab Kings",
+            "price_cr": 11.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 145.86,
+            "death_econ": 9.84,
+            "clutch_score": 5.5,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:marco_jansen",
+        "fields": {
+            "name": "Marco Jansen",
+            "team": "Punjab Kings",
+            "price_cr": 7.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 107.91,
+            "death_econ": 9.28,
+            "clutch_score": 3.5,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:shashank_singh",
+        "fields": {
+            "name": "Shashank Singh",
+            "team": "Punjab Kings",
+            "price_cr": 5.5,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 158.24,
+            "death_econ": 9.1,
+            "clutch_score": 2.75,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:nehal_wadhera",
+        "fields": {
+            "name": "Nehal Wadhera",
+            "team": "Punjab Kings",
+            "price_cr": 4.2,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 141.02,
+            "death_econ": 7.76,
+            "clutch_score": 2.1,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:prabhsimran_singh",
+        "fields": {
+            "name": "Prabhsimran Singh",
+            "team": "Punjab Kings",
+            "price_cr": 4.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 155.67,
+            "death_econ": 0.0,
+            "clutch_score": 2.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:priyansh_arya",
+        "fields": {
+            "name": "Priyansh Arya",
+            "team": "Punjab Kings",
+            "price_cr": 3.8,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 191.62,
+            "death_econ": 0.0,
+            "clutch_score": 1.9,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:mitchell_owen",
+        "fields": {
+            "name": "Mitchell Owen",
+            "team": "Punjab Kings",
+            "price_cr": 3.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 1.5,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:azmatullah_omarzai",
+        "fields": {
+            "name": "Azmatullah Omarzai",
+            "team": "Punjab Kings",
+            "price_cr": 2.4,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 133.78,
+            "death_econ": 9.69,
+            "clutch_score": 1.2,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:lockie_ferguson",
+        "fields": {
+            "name": "Lockie Ferguson",
+            "team": "Punjab Kings",
+            "price_cr": 2.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 156.52,
+            "death_econ": 8.96,
+            "clutch_score": 1.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:vijaykumar_vyshak",
+        "fields": {
+            "name": "Vijaykumar Vyshak",
+            "team": "Punjab Kings",
+            "price_cr": 1.8,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 116.67,
+            "death_econ": 10.47,
+            "clutch_score": 0.9,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:yash_thakur",
+        "fields": {
+            "name": "Yash Thakur",
+            "team": "Punjab Kings",
+            "price_cr": 1.6,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 10.43,
+            "clutch_score": 0.8,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:harpreet_brar",
+        "fields": {
+            "name": "Harpreet Brar",
+            "team": "Punjab Kings",
+            "price_cr": 1.5,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 120.2,
+            "death_econ": 8.03,
+            "clutch_score": 0.75,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:vishnu_vinod",
+        "fields": {
+            "name": "Vishnu Vinod",
+            "team": "Punjab Kings",
+            "price_cr": 0.95,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 100.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.47,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:xavier_bartlett",
+        "fields": {
+            "name": "Xavier Bartlett",
+            "team": "Punjab Kings",
+            "price_cr": 0.8,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 110.0,
+            "death_econ": 9.76,
+            "clutch_score": 0.4,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:pyla_avinash",
+        "fields": {
+            "name": "Pyla Avinash",
+            "team": "Punjab Kings",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:harnoor_pannu",
+        "fields": {
+            "name": "Harnoor Pannu",
+            "team": "Punjab Kings",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:musheer_khan",
+        "fields": {
+            "name": "Musheer Khan",
+            "team": "Punjab Kings",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 13.5,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:suryansh_shedge",
+        "fields": {
+            "name": "Suryansh Shedge",
+            "team": "Punjab Kings",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 63.64,
+            "death_econ": 13.33,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:josh_inglis",
+        "fields": {
+            "name": "Josh Inglis",
+            "team": "Punjab Kings",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 162.57,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:pravin_dubey",
+        "fields": {
+            "name": "Pravin Dubey",
+            "team": "Punjab Kings",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:kuldeep_sen",
+        "fields": {
+            "name": "Kuldeep Sen",
+            "team": "Punjab Kings",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 0.0,
+            "death_econ": 9.63,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:yashasvi_jaiswal",
+        "fields": {
+            "name": "Yashasvi Jaiswal",
+            "team": "Rajasthan Royals",
+            "price_cr": 18.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 153.7,
+            "death_econ": 36.0,
+            "clutch_score": 9.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:riyan_parag",
+        "fields": {
+            "name": "Riyan Parag",
+            "team": "Rajasthan Royals",
+            "price_cr": 14.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 142.39,
+            "death_econ": 9.64,
+            "clutch_score": 7.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:ravindra_jadeja",
+        "fields": {
+            "name": "Ravindra Jadeja",
+            "team": "Rajasthan Royals",
+            "price_cr": 14.0,
+            "hand": "Unknown",
+            "role": "Retained (Trade - from CSK)",
+            "career_sr": 130.67,
+            "death_econ": 7.68,
+            "clutch_score": 7.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:dhruv_jurel",
+        "fields": {
+            "name": "Dhruv Jurel",
+            "team": "Rajasthan Royals",
+            "price_cr": 14.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 158.23,
+            "death_econ": 0.0,
+            "clutch_score": 7.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:jofra_archer",
+        "fields": {
+            "name": "Jofra Archer",
+            "team": "Rajasthan Royals",
+            "price_cr": 12.5,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 147.22,
+            "death_econ": 7.94,
+            "clutch_score": 6.25,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:shimron_hetmyer",
+        "fields": {
+            "name": "Shimron Hetmyer",
+            "team": "Rajasthan Royals",
+            "price_cr": 11.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 152.57,
+            "death_econ": 0.0,
+            "clutch_score": 5.5,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:tushar_deshpande",
+        "fields": {
+            "name": "Tushar Deshpande",
+            "team": "Rajasthan Royals",
+            "price_cr": 6.5,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 160.61,
+            "death_econ": 9.96,
+            "clutch_score": 3.25,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:sandeep_sharma",
+        "fields": {
+            "name": "Sandeep Sharma",
+            "team": "Rajasthan Royals",
+            "price_cr": 4.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 81.08,
+            "death_econ": 8.13,
+            "clutch_score": 2.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:nandre_burger",
+        "fields": {
+            "name": "Nandre Burger",
+            "team": "Rajasthan Royals",
+            "price_cr": 3.5,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 60.0,
+            "death_econ": 8.61,
+            "clutch_score": 1.75,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:sam_curran",
+        "fields": {
+            "name": "Sam Curran",
+            "team": "Rajasthan Royals",
+            "price_cr": 2.4,
+            "hand": "Unknown",
+            "role": "Retained (Trade - from CSK)",
+            "career_sr": 137.52,
+            "death_econ": 9.74,
+            "clutch_score": 1.2,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:kwena_maphaka",
+        "fields": {
+            "name": "Kwena Maphaka",
+            "team": "Rajasthan Royals",
+            "price_cr": 1.5,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 400.0,
+            "death_econ": 13.0,
+            "clutch_score": 0.75,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:vaibhav_sooryavanshi",
+        "fields": {
+            "name": "Vaibhav Sooryavanshi",
+            "team": "Rajasthan Royals",
+            "price_cr": 1.1,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.55,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:donovan_ferreira",
+        "fields": {
+            "name": "Donovan Ferreira",
+            "team": "Rajasthan Royals",
+            "price_cr": 1.0,
+            "hand": "Unknown",
+            "role": "Retained (Trade - from DC)",
+            "career_sr": 129.51,
+            "death_econ": 0.0,
+            "clutch_score": 0.5,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:shubham_dubey",
+        "fields": {
+            "name": "Shubham Dubey",
+            "team": "Rajasthan Royals",
+            "price_cr": 0.8,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.4,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:yudhvir_singh",
+        "fields": {
+            "name": "Yudhvir Singh",
+            "team": "Rajasthan Royals",
+            "price_cr": 0.35,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 72.31,
+            "death_econ": 0.0,
+            "clutch_score": 0.17,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:lhuan-dre_pretorius",
+        "fields": {
+            "name": "Lhuan-dre Pretorius",
+            "team": "Rajasthan Royals",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:wanindu_hasaranga",
+        "fields": {
+            "name": "Wanindu Hasaranga",
+            "team": "Rajasthan Royals",
+            "price_cr": 5.25,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 2.62,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:ravi_bishnoi",
+        "fields": {
+            "name": "Ravi Bishnoi",
+            "team": "Rajasthan Royals",
+            "price_cr": 7.2,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 111.76,
+            "death_econ": 0.0,
+            "clutch_score": 3.6,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:ashton_turner",
+        "fields": {
+            "name": "Ashton Turner",
+            "team": "Rajasthan Royals",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 85.71,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:kumar_kartikeya",
+        "fields": {
+            "name": "Kumar Kartikeya",
+            "team": "Rajasthan Royals",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 70.59,
+            "death_econ": 8.66,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:shubham_shinde",
+        "fields": {
+            "name": "Shubham Shinde",
+            "team": "Rajasthan Royals",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:tanush_kotian",
+        "fields": {
+            "name": "Tanush Kotian",
+            "team": "Rajasthan Royals",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 77.42,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:nitesh_kumar_chouhan",
+        "fields": {
+            "name": "Nitesh Kumar Chouhan",
+            "team": "Rajasthan Royals",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 0.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:virat_kohli",
+        "fields": {
+            "name": "Virat Kohli",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 21.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 133.84,
+            "death_econ": 8.8,
+            "clutch_score": 10.5,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:josh_hazlewood",
+        "fields": {
+            "name": "Josh Hazlewood",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 12.5,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 65.52,
+            "death_econ": 8.26,
+            "clutch_score": 6.25,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:phil_salt",
+        "fields": {
+            "name": "Phil Salt",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 11.5,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 176.51,
+            "death_econ": 0.0,
+            "clutch_score": 5.75,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:rajat_patidar",
+        "fields": {
+            "name": "Rajat Patidar",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 11.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 161.97,
+            "death_econ": 0.0,
+            "clutch_score": 5.5,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:jitesh_sharma",
+        "fields": {
+            "name": "Jitesh Sharma",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 11.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 120.0,
+            "death_econ": 9.82,
+            "clutch_score": 5.5,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:bhuvneshwar_kumar",
+        "fields": {
+            "name": "Bhuvneshwar Kumar",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 10.75,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 92.16,
+            "death_econ": 7.72,
+            "clutch_score": 5.38,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:rasikh_salam",
+        "fields": {
+            "name": "Rasikh Salam",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 6.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 100.0,
+            "death_econ": 10.06,
+            "clutch_score": 3.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:krunal_pandya",
+        "fields": {
+            "name": "Krunal Pandya",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 5.75,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 132.2,
+            "death_econ": 7.54,
+            "clutch_score": 2.88,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:yash_dayal",
+        "fields": {
+            "name": "Yash Dayal",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 5.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 44.44,
+            "death_econ": 9.58,
+            "clutch_score": 2.5,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:tim_david",
+        "fields": {
+            "name": "Tim David",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 3.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 180.87,
+            "death_econ": 18.0,
+            "clutch_score": 1.5,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:suyash_sharma",
+        "fields": {
+            "name": "Suyash Sharma",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 2.6,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 8.74,
+            "clutch_score": 1.3,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:jacob_bethell",
+        "fields": {
+            "name": "Jacob Bethell",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 2.6,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 171.79,
+            "death_econ": 0.0,
+            "clutch_score": 1.3,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:devdutt_padikkal",
+        "fields": {
+            "name": "Devdutt Padikkal",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 2.0,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 129.57,
+            "death_econ": 0.0,
+            "clutch_score": 1.0,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:nuwan_thushara",
+        "fields": {
+            "name": "Nuwan Thushara",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 1.6,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 9.43,
+            "clutch_score": 0.8,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:romario_shepherd",
+        "fields": {
+            "name": "Romario Shepherd",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 1.5,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 210.38,
+            "death_econ": 12.21,
+            "clutch_score": 0.75,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:swapnil_singh",
+        "fields": {
+            "name": "Swapnil Singh",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 0.5,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 113.33,
+            "death_econ": 8.93,
+            "clutch_score": 0.25,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:abhinandan_singh",
+        "fields": {
+            "name": "Abhinandan Singh",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Retained",
+            "career_sr": 0.0,
+            "death_econ": 12.62,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:venkatesh_iyer",
+        "fields": {
+            "name": "Venkatesh Iyer",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 7.0,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 138.23,
+            "death_econ": 10.59,
+            "clutch_score": 3.5,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:liam_livingstone",
+        "fields": {
+            "name": "Liam Livingstone",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 3.0,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 157.78,
+            "death_econ": 9.02,
+            "clutch_score": 1.5,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:suyash_prabhudessai",
+        "fields": {
+            "name": "Suyash Prabhudessai",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 120.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:mohit_rathee",
+        "fields": {
+            "name": "Mohit Rathee",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 3.0,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 50.0,
+            "death_econ": 14.5,
+            "clutch_score": 1.5,
+            "venue_fit": "Standard"
+        }
+    },
+    {
+        "key": "player:manoj_bhandage",
+        "fields": {
+            "name": "Manoj Bhandage",
+            "team": "Royal Challengers Bengaluru",
+            "price_cr": 0.3,
+            "hand": "Unknown",
+            "role": "Auction Buy",
+            "career_sr": 25.0,
+            "death_econ": 0.0,
+            "clutch_score": 0.15,
+            "venue_fit": "Standard"
+        }
+    }
+]

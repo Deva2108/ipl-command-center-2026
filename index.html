@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>IPL SPICE | Glacier Edition</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline-variant": "#2a3a48",
+                        "error": "#ff6b6b",
+                        "inverse-on-surface": "#0a0e1a",
+                        "surface-container-lowest": "#0a0e1a",
+                        "background": "#0a0e1a",
+                        "on-tertiary-fixed": "#1a002e",
+                        "surface-container-high": "#1a2438",
+                        "on-secondary-fixed": "#0d1f2b",
+                        "on-error-container": "#ffb3b3",
+                        "primary": "#7dd3fc",
+                        "error-container": "#3d1414",
+                        "tertiary-fixed-dim": "#c8a0f0",
+                        "tertiary-fixed": "#e8d0ff",
+                        "surface-container-highest": "#202c42",
+                        "surface": "#0f1524",
+                        "secondary": "#88b4cc",
+                        "secondary-container": "#1a3a4e",
+                        "on-tertiary": "#1a002e",
+                        "secondary-fixed-dim": "#88b4cc",
+                        "on-primary-fixed": "#001f2e",
+                        "surface-bright": "#1a2438",
+                        "on-secondary-fixed-variant": "#2a4a5e",
+                        "on-primary-fixed-variant": "#004d73",
+                        "surface-container": "#141c2e",
+                        "on-primary-container": "#c8eaff",
+                        "surface-variant": "#1a2438",
+                        "inverse-primary": "#0a4c6e",
+                        "inverse-surface": "#e0e8f0",
+                        "on-surface-variant": "#a0b4c4",
+                        "primary-fixed": "#c8eaff",
+                        "on-secondary-container": "#c0d8e8",
+                        "tertiary": "#c8a0f0",
+                        "on-background": "#e0e8f0",
+                        "tertiary-container": "#3d2060",
+                        "surface-tint": "#7dd3fc",
+                        "on-tertiary-fixed-variant": "#4d2a73",
+                        "on-tertiary-container": "#e8d0ff",
+                        "on-primary": "#001f2e",
+                        "primary-fixed-dim": "#7dd3fc",
+                        "outline": "#4a6070",
+                        "primary-container": "#0e4d6e",
+                        "on-secondary": "#001f2e",
+                        "surface-dim": "#0f1524",
+                        "surface-container-low": "#111828",
+                        "secondary-fixed": "#c0d8e8",
+                        "on-error": "#1a0000",
+                        "on-surface": "#e0e8f0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Inter"],
+                        "display": ["Inter"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .glass-panel {
+            background: rgba(15, 21, 36, 0.6);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(125, 211, 252, 0.1);
+        }
+        .glass-elevated {
+            background: rgba(15, 21, 36, 0.75);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(125, 211, 252, 0.15);
+        }
+        .neon-glow {
+            box-shadow: 0 0 30px rgba(125, 211, 252, 0.05);
+        }
+        body {
+            background-color: #0a0e1a;
+            color: #e0e8f0;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <!-- TopAppBar -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-surface/60 backdrop-blur-xl border-b border-primary/10 shadow-[0_0_30px_rgba(125,211,252,0.05)]">
+        <div class="flex justify-between items-center w-full px-8 py-4 max-w-full">
+            <div class="flex items-center gap-8">
+                <span class="text-2xl font-black text-primary drop-shadow-[0_0_10px_rgba(125,211,252,0.5)] tracking-wide">IPL<span class="text-white">SPICE</span></span>
+                <nav class="hidden md:flex items-center gap-6">
+                    <a class="text-primary border-b-2 border-primary pb-1 font-headline font-semibold tracking-wide" href="#">Home</a>
+                    <a class="text-on-surface-variant hover:text-on-surface transition-colors font-headline font-semibold tracking-wide" href="#clutch">Clutch</a>
+                    <a class="text-on-surface-variant hover:text-on-surface transition-colors font-headline font-semibold tracking-wide" href="#spice">Spice</a>
+                    <a class="text-on-surface-variant hover:text-on-surface transition-colors font-headline font-semibold tracking-wide" href="#">Comparison</a>
+                </nav>
+            </div>
+            <div class="flex items-center gap-4">
+                <button class="p-2 rounded-full hover:bg-primary/10 hover:text-primary transition-all active:scale-90">
+                    <span class="material-symbols-outlined">notifications</span>
+                </button>
+                <button class="p-2 rounded-full hover:bg-primary/10 hover:text-primary transition-all active:scale-90">
+                    <span class="material-symbols-outlined">settings</span>
+                </button>
+                <div class="flex items-center gap-3 glass-panel px-4 py-1.5 rounded-full border-primary/20">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                    <span class="text-[10px] font-black text-white tracking-widest">LIVE ENGINE ACTIVE</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="mt-24 px-8 pb-12 flex-grow grid grid-cols-12 gap-6">
+        <!-- Left Panel: Points Table -->
+        <aside class="col-span-12 lg:col-span-3 space-y-6">
+            <section class="glass-panel p-6 rounded-xl neon-glow">
+                <h2 class="text-primary font-headline font-bold text-lg mb-4 flex items-center gap-2">
+                    <span class="material-symbols-outlined">leaderboard</span> Points Table
+                </h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm text-left border-separate border-spacing-y-2">
+                        <thead>
+                            <tr class="text-on-surface-variant uppercase text-[10px] tracking-widest">
+                                <th class="pb-2 font-normal">Pos</th>
+                                <th class="pb-2 font-normal">Team</th>
+                                <th class="pb-2 font-normal text-center">P</th>
+                                <th class="pb-2 font-normal text-center">PTS</th>
+                                <th class="pb-2 font-normal text-right">NRR</th>
+                            </tr>
+                        </thead>
+                        <tbody id="pts-body" class="font-body">
+                            <!-- Dynamic Content -->
+                        </tbody>
+                    </table>
+                </div>
+                <button class="w-full mt-4 py-2 text-xs font-semibold text-primary uppercase tracking-widest hover:bg-primary/5 rounded-lg transition-all">View Full Table</button>
+            </section>
+
+            <!-- Clutch Metrics -->
+            <div id="clutch" class="space-y-4">
+                <div class="glass-panel p-4 rounded-xl border-l-4 border-tertiary">
+                    <p class="text-[10px] text-on-surface-variant uppercase tracking-widest mb-1">Clutch Bowler</p>
+                    <div id="clutch-bowler-card" class="flex items-center gap-3">
+                        <!-- Dynamic Content -->
+                    </div>
+                </div>
+                <div class="glass-panel p-4 rounded-xl border-l-4 border-secondary">
+                    <p class="text-[10px] text-on-surface-variant uppercase tracking-widest mb-1">Clutch Batter</p>
+                    <div id="clutch-batter-card" class="flex items-center gap-3">
+                        <!-- Dynamic Content -->
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Center Canvas -->
+        <div class="col-span-12 lg:col-span-6 space-y-6">
+            <!-- Match Carousel -->
+            <section class="relative overflow-hidden rounded-2xl">
+                <div id="match-carousel" class="flex gap-4 overflow-x-auto pb-4 no-scrollbar scroll-smooth snap-x">
+                    <!-- Dynamic Match Cards -->
+                </div>
+            </section>
+
+            <!-- Win Probability Section -->
+            <section class="glass-panel p-8 rounded-2xl relative overflow-hidden">
+                <div class="flex justify-between items-end mb-6 relative z-10">
+                    <div>
+                        <h3 class="text-sm font-bold uppercase tracking-widest text-on-surface-variant mb-1">Predictive Analytics</h3>
+                        <h2 class="text-2xl font-black text-white">Win Probability</h2>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-xs text-primary font-bold uppercase bg-primary/10 px-2 py-1 rounded">Live Projection</span>
+                    </div>
+                </div>
+                <div id="win-prob-container" class="relative h-24 flex items-center z-10">
+                    <!-- Dynamic Win Probability Bar -->
+                </div>
+                <div id="win-prob-stats" class="mt-8 grid grid-cols-3 gap-4 relative z-10">
+                    <!-- Dynamic Stats -->
+                </div>
+                <div class="absolute -bottom-12 -left-12 w-64 h-64 bg-primary/10 blur-[80px] rounded-full pointer-events-none"></div>
+                <div class="absolute -top-12 -right-12 w-64 h-64 bg-tertiary/10 blur-[80px] rounded-full pointer-events-none"></div>
+            </section>
+
+            <!-- Spice Engine Section -->
+            <section id="spice" class="space-y-4">
+                <div class="flex justify-between items-center">
+                    <h2 class="text-xl font-black text-white flex items-center gap-2">
+                        <span class="material-symbols-outlined text-error">local_fire_department</span> Spice Engine (Historical)
+                    </h2>
+                </div>
+                <div id="spice-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- Dynamic Spice Cards -->
+                </div>
+            </section>
+
+            <!-- Team Grid Section -->
+            <section class="space-y-4">
+                <div class="flex justify-between items-center">
+                    <h2 class="text-xl font-black text-white flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary">groups</span> Team Ecosystem
+                    </h2>
+                </div>
+                <div id="team-grid" class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                    <!-- Dynamic Team Cards -->
+                </div>
+            </section>
+        </div>
+
+        <!-- Right Panel: Player Performance -->
+        <aside class="col-span-12 lg:col-span-3 space-y-6">
+            <!-- Super Hero Spotlight -->
+            <section id="mvp-spotlight" class="glass-elevated rounded-2xl overflow-hidden relative group">
+                <!-- Dynamic MVP Content -->
+            </section>
+
+            <!-- Caps Comparison -->
+            <div class="space-y-4">
+                <div class="glass-panel p-5 rounded-xl border-b-4 border-orange-500/50">
+                    <div class="flex justify-between items-center mb-4">
+                        <h4 class="text-xs font-black uppercase tracking-widest flex items-center gap-2">
+                            <span class="material-symbols-outlined text-orange-500">sports_score</span> Orange Cap
+                        </h4>
+                        <span class="text-[10px] text-on-surface-variant font-bold">Runs</span>
+                    </div>
+                    <div id="orange-cap-list" class="space-y-3">
+                        <!-- Dynamic Content -->
+                    </div>
+                </div>
+                <div class="glass-panel p-5 rounded-xl border-b-4 border-purple-500/50">
+                    <div class="flex justify-between items-center mb-4">
+                        <h4 class="text-xs font-black uppercase tracking-widest flex items-center gap-2">
+                            <span class="material-symbols-outlined text-purple-500">sports_cricket</span> Purple Cap
+                        </h4>
+                        <span class="text-[10px] text-on-surface-variant font-bold">Wkts</span>
+                    </div>
+                    <div id="purple-cap-list" class="space-y-3">
+                        <!-- Dynamic Content -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Side Banner / Comparison Teaser -->
+            <div class="glass-panel p-6 rounded-2xl bg-gradient-to-br from-primary/10 to-transparent border border-primary/20">
+                <p class="text-xs font-bold text-primary uppercase tracking-widest mb-2">Stat Comparison</p>
+                <div class="flex items-center justify-between mb-4">
+                    <div class="flex -space-x-4">
+                        <div class="w-12 h-12 rounded-full border-2 border-surface bg-primary/20 flex items-center justify-center text-primary font-black">VK</div>
+                        <div class="w-12 h-12 rounded-full border-2 border-surface bg-tertiary/20 flex items-center justify-center text-tertiary font-black">MS</div>
+                    </div>
+                    <span class="material-symbols-outlined text-primary">analytics</span>
+                </div>
+                <h4 class="font-bold mb-2">Legendary Matchup</h4>
+                <p class="text-xs text-on-surface-variant mb-4">In-depth head-to-head comparison of historical performance under extreme pressure.</p>
+                <button class="w-full py-2 bg-primary/10 text-primary border border-primary/20 rounded-lg text-xs font-bold hover:bg-primary/20 transition-all">Launch Comparison</button>
+            </div>
+        </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-surface/60 backdrop-blur-xl border-t border-primary/10 mt-auto">
+        <div class="flex flex-col md:flex-row justify-between items-center w-full px-8 py-6">
+            <div class="flex flex-col md:flex-row items-center gap-6">
+                <span class="text-lg font-bold text-primary tracking-tight">IPL <span class="font-normal text-on-surface-variant/50">SPICE</span></span>
+                <p class="font-body text-sm text-on-surface-variant">© 2026 Spicy Analytics Dashboard. Glacier Edition.</p>
+            </div>
+            <div class="flex gap-8 mt-4 md:mt-0">
+                <a class="font-body text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Privacy</a>
+                <a class="font-body text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">Terms</a>
+                <a class="font-body text-sm text-on-surface-variant hover:text-primary transition-colors" href="#">API Access</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let data = null;
+
+        async function init() {
+            try {
+                const res = await fetch('spicy_match_data/dashboard_summary.json');
+                data = await res.json();
+                renderUI();
+            } catch (e) {
+                console.error("Pipeline Failure", e);
+            }
+        }
+
+        function renderUI() {
+            renderPointsTable();
+            renderClutchMetrics();
+            renderMatchCarousel();
+            renderWinProbability();
+            renderSpiceEngine();
+            renderSpotlight();
+            renderCapLists();
+            renderTeamGrid();
+        }
+
+        function renderPointsTable() {
+            const body = document.getElementById('pts-body');
+            body.innerHTML = data.points_table.map((t, i) => `
+                <tr class="${i < 4 ? 'bg-primary/10' : 'text-on-surface-variant/60'} rounded-lg group hover:bg-primary/20 transition-all cursor-pointer">
+                    <td class="py-3 pl-3 rounded-l-lg font-bold text-primary">${i + 1}</td>
+                    <td class="py-3 font-semibold">${t.t}</td>
+                    <td class="py-3 text-center">${t.p}</td>
+                    <td class="py-3 text-center font-bold">${t.pts}</td>
+                    <td class="py-3 pr-3 text-right text-xs rounded-r-lg ${t.n.startsWith('+') ? 'text-primary' : 'text-error'}">${t.n}</td>
+                </tr>
+            `).join('');
+        }
+
+        function renderClutchMetrics() {
+            const topBowler = data.bowl_2026[0];
+            document.getElementById('clutch-bowler-card').innerHTML = `
+                <div class="w-12 h-12 rounded-lg bg-tertiary/20 flex items-center justify-center text-tertiary font-black text-xs">BOW</div>
+                <div>
+                    <p class="font-bold">${topBowler.Player}</p>
+                    <p class="text-xs text-primary">${topBowler.Wickets} Wickets | Impact ${topBowler['Bowling Impact'].toFixed(1)}</p>
+                </div>
+            `;
+
+            const topBatter = data.bat_2026[0];
+            document.getElementById('clutch-batter-card').innerHTML = `
+                <div class="w-12 h-12 rounded-lg bg-secondary/20 flex items-center justify-center text-secondary font-black text-xs">BAT</div>
+                <div>
+                    <p class="font-bold">${topBatter.Player}</p>
+                    <p class="text-xs text-primary">${topBatter.Runs} Runs | Impact ${topBatter['Batting Impact'].toFixed(1)}</p>
+                </div>
+            `;
+        }
+
+        function renderMatchCarousel() {
+            const carousel = document.getElementById('match-carousel');
+            const colors = {
+                "MI": "blue", "CSK": "yellow", "RCB": "red", "KKR": "purple", 
+                "SRH": "orange", "RR": "pink", "GT": "emerald", "LSG": "cyan", 
+                "DC": "blue", "PBKS": "red"
+            };
+
+            carousel.innerHTML = data.recent_matches.map(m => `
+                <div class="min-w-[350px] snap-center glass-elevated p-6 rounded-2xl relative overflow-hidden flex flex-col items-center justify-center border-white/5">
+                    <div class="flex items-center justify-between w-full z-10">
+                        <div class="text-center">
+                            <div class="w-14 h-14 bg-${colors[m.t1] || 'slate'}-900/30 rounded-full flex items-center justify-center mb-2 border border-primary/20">
+                                <span class="font-black text-xl text-white">${m.t1}</span>
+                            </div>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <span class="text-primary font-black text-2xl italic tracking-tighter">VS</span>
+                            <span class="text-[8px] text-on-surface-variant uppercase font-bold tracking-widest mt-1">${m.t1} vs ${m.t2}</span>
+                        </div>
+                        <div class="text-center">
+                            <div class="w-14 h-14 bg-${colors[m.t2] || 'slate'}-900/30 rounded-full flex items-center justify-center mb-2 border border-tertiary/20">
+                                <span class="font-black text-xl text-white">${m.t2}</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-4 w-full flex justify-between items-center z-10">
+                        <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">${m.date}</span>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function renderWinProbability() {
+            const wp = data.win_prob;
+            const container = document.getElementById('win-prob-container');
+            container.innerHTML = `
+                <div class="w-[${wp.p1}%] h-full bg-gradient-to-r from-blue-600/60 to-primary/80 rounded-l-xl flex flex-col justify-center px-6 relative group overflow-hidden border-r border-white/10">
+                    <span class="text-3xl font-black italic">${wp.p1}%</span>
+                    <span class="text-[10px] font-bold tracking-widest uppercase text-white/70">${wp.t1}</span>
+                </div>
+                <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-12 h-12 glass-elevated rounded-full flex items-center justify-center border-2 border-primary shadow-[0_0_20px_rgba(125,211,252,0.4)] z-20">
+                    <span class="font-black italic text-primary text-sm">VS</span>
+                </div>
+                <div class="w-[${wp.p2}%] h-full bg-gradient-to-l from-yellow-600/60 to-tertiary/80 rounded-r-xl flex flex-col justify-center items-end px-6 relative group overflow-hidden border-l border-white/10">
+                    <span class="text-3xl font-black italic">${wp.p2}%</span>
+                    <span class="text-[10px] font-bold tracking-widest uppercase text-white/70">${wp.t2}</span>
+                </div>
+            `;
+
+            document.getElementById('win-prob-stats').innerHTML = `
+                <div class="text-center p-3 rounded-xl bg-white/5">
+                    <p class="text-[8px] uppercase text-on-surface-variant font-bold tracking-tighter">Current RR</p>
+                    <p class="text-lg font-black text-primary">${wp.curr_rr}</p>
+                </div>
+                <div class="text-center p-3 rounded-xl bg-white/5 border border-primary/20">
+                    <p class="text-[8px] uppercase text-on-surface-variant font-bold tracking-tighter">Proj. Score</p>
+                    <p class="text-lg font-black text-white">${wp.proj_score}</p>
+                </div>
+                <div class="text-center p-3 rounded-xl bg-white/5">
+                    <p class="text-[8px] uppercase text-on-surface-variant font-bold tracking-tighter">Wickets</p>
+                    <p class="text-lg font-black text-tertiary">${wp.wickets}</p>
+                </div>
+            `;
+        }
+
+        function renderSpiceEngine() {
+            const grid = document.getElementById('spice-grid');
+            grid.innerHTML = data.market_taane.slice(0, 4).map(p => `
+                <div class="glass-panel p-4 rounded-xl border-primary/10 relative overflow-hidden group">
+                    <div class="flex justify-between items-start mb-2">
+                        <h4 class="text-sm font-black text-white">${p.name}</h4>
+                        <span class="text-[8px] font-black bg-primary/10 text-primary px-2 py-0.5 rounded">VPI: ${p.vpi.toFixed(0)}</span>
+                    </div>
+                    <p class="text-[11px] font-medium text-on-surface-variant leading-relaxed italic">"${p.msg}"</p>
+                </div>
+            `).join('');
+        }
+
+        function renderTeamGrid() {
+            const grid = document.getElementById('team-grid');
+            const teams = [
+                { id: "MI", city: "Mumbai", name: "Indians", color: "blue-500" },
+                { id: "CSK", city: "Chennai", name: "Super Kings", color: "yellow-500" },
+                { id: "RCB", city: "Bengaluru", name: "Royal Challengers", color: "red-600" },
+                { id: "KKR", city: "Kolkata", name: "Knight Riders", color: "purple-600" }
+            ];
+            grid.innerHTML = teams.map(t => `
+                <div class="glass-panel p-4 rounded-xl border-l-4 border-${t.color} hover:scale-105 transition-transform cursor-pointer relative overflow-hidden">
+                    <div class="font-black text-xl italic opacity-10 absolute right-2 top-2">${t.id}</div>
+                    <p class="text-[10px] font-bold text-on-surface-variant uppercase tracking-tighter">${t.city}</p>
+                    <p class="text-sm font-black">${t.name}</p>
+                </div>
+            `).join('');
+        }
+
+        function renderSpotlight() {
+            const spotlight = document.getElementById('mvp-spotlight');
+            const mvp = data.mvp;
+            spotlight.innerHTML = `
+                <div class="h-48 bg-gradient-to-br from-primary/20 to-tertiary/20 relative flex items-center justify-center">
+                    <span class="material-symbols-outlined text-6xl text-primary/40">military_tech</span>
+                    <div class="absolute inset-0 bg-gradient-to-t from-surface to-transparent"></div>
+                    <div class="absolute bottom-4 left-6 right-6">
+                        <div class="flex items-center gap-2 mb-1">
+                            <span class="w-2 h-2 bg-error rounded-full animate-pulse"></span>
+                            <span class="text-[10px] font-bold text-white uppercase tracking-widest">Season MVP</span>
+                        </div>
+                        <h3 class="text-xl font-black leading-none mb-1">${mvp.Player}</h3>
+                        <p class="text-xs font-semibold text-primary">${mvp.Team}</p>
+                    </div>
+                </div>
+                <div class="p-4 bg-surface/80 border-t border-white/5 grid grid-cols-2 gap-4">
+                    <div>
+                        <p class="text-[8px] text-on-surface-variant font-bold uppercase tracking-tighter">Total Runs</p>
+                        <p class="text-lg font-black">${mvp.Runs}</p>
+                    </div>
+                    <div>
+                        <p class="text-[8px] text-on-surface-variant font-bold uppercase tracking-tighter">Impact Score</p>
+                        <p class="text-lg font-black">${mvp['Batting Impact'].toFixed(1)}</p>
+                    </div>
+                </div>
+            `;
+        }
+
+        function renderCapLists() {
+            const orangeList = document.getElementById('orange-cap-list');
+            orangeList.innerHTML = data.bat_2026.slice(0, 3).map((p, i) => `
+                <div class="flex items-center justify-between group cursor-pointer ${i === 0 ? '' : 'opacity-70 hover:opacity-100'} transition-all">
+                    <div class="flex items-center gap-3">
+                        <span class="text-[10px] font-black text-on-surface-variant">0${i + 1}</span>
+                        <span class="text-sm font-bold">${p.Player}</span>
+                    </div>
+                    <span class="font-black ${i === 0 ? 'text-orange-500' : ''}">${p.Runs}</span>
+                </div>
+            `).join('');
+
+            const purpleList = document.getElementById('purple-cap-list');
+            purpleList.innerHTML = data.bowl_2026.slice(0, 3).map((p, i) => `
+                <div class="flex items-center justify-between group cursor-pointer ${i === 0 ? '' : 'opacity-70 hover:opacity-100'} transition-all">
+                    <div class="flex items-center gap-3">
+                        <span class="text-[10px] font-black text-on-surface-variant">0${i + 1}</span>
+                        <span class="text-sm font-bold">${p.Player}</span>
+                    </div>
+                    <span class="font-black ${i === 0 ? 'text-purple-500' : ''}">${p.Wickets}</span>
+                </div>
+            `).join('');
+        }
+
+        init();
+    </script>
+</body>
+</html>
